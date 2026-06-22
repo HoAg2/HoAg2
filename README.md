@@ -1,3 +1,5 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&section=header&text=새로운%20환경,%20익숙한%20발걸음&fontSize=30&fontColor=F0FDF4&color=gradient&fontAlignY=38" />
+
 ## 🛠️ Tech Stacks & Capability
 
 > **"특정 기술에 갇히지 않고, 필요한 기술을 빠르게 습득하여 비즈니스 문제를 해결합니다."**  
